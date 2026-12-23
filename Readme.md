@@ -192,19 +192,7 @@ Setup instructions will be added once frontend integration begins.
 
 ---
 
-## 🔐 Authentication Flow
 
-1. User logs in
-2. Server returns JWT
-3. Token is sent in headers:
-
-```
-Authorization: Bearer <token>
-```
-
-4. Protected routes validate token and role
-
----
 
 
 
