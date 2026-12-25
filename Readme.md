@@ -179,18 +179,7 @@ Swagger provides:
 
 ---
 
-## 🖥 Frontend Setup (Planned)
 
-The frontend will:
-
-* Consume the backend REST APIs
-* Handle authentication and token storage
-* Provide UI for snippets and folders
-* Include admin dashboard for analytics
-
-Setup instructions will be added once frontend integration begins.
-
----
 
 
 
