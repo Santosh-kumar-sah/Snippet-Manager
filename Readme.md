@@ -186,6 +186,3 @@ Swagger provides:
 
 
 
-## 🙌 Author
-
-Built as a learning‑focused full‑stack project demonstrating real‑world backend patterns and frontend integration.
