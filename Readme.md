@@ -146,10 +146,5 @@ Once the backend is running, open:
 http://localhost:8000/api-docs
 ```
 
-Swagger provides:
-
-* Available endpoints
-* Request/response details
-* Authorization testing via JWT
 
 ---
